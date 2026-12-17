@@ -66,6 +66,7 @@ libraryDependencies ++= Seq(
   // Introduced through org.webjars:bootstrap:3.4.1
   // Fix available in next major bootstrap version - this will involve a lot of breaking changes however.
   "org.webjars" % "jquery" % "3.7.1",
+  "com.google.guava" % "guava" % "33.7.2-jre",
 )
 
 routesImport ++= Seq("com.madgag.scalagithub.model._","com.madgag.playgithub.Binders._")
