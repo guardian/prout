@@ -20,8 +20,8 @@ Test / testOptions +=
 
 val playGitHubVersion = "9.0.1"
 
-val jacksonVersion         = "2.22.4"
-val jacksonDatabindVersion = "2.22.4"
+val jacksonVersion         = "2.23.1"
+val jacksonDatabindVersion = "2.23.1"
 
 val jacksonOverrides = Seq(
   "com.fasterxml.jackson.core"     % "jackson-core",
